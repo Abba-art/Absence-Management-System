@@ -1,0 +1,36 @@
+# =========================
+# Node modules (toujours trop gros)
+# =========================
+front-end-maxIA/node_modules/
+
+# =========================
+# Build / cache / Vite
+# =========================
+front-end-maxIA/dist/
+front-end-maxIA/.vite/
+front-end-maxIA/.env
+front-end-maxIA/.env.local
+front-end-maxIA/.env.*.local
+
+# =========================
+# Logs
+# =========================
+front-end-maxIA/npm-debug.log*
+front-end-maxIA/yarn-debug.log*
+front-end-maxIA/yarn-error.log*
+
+# =========================
+# OS & IDE
+# =========================
+front-end-maxIA/.DS_Store
+front-end-maxIA/Thumbs.db
+front-end-maxIA/.vscode/
+front-end-maxIA/.idea/
+front-end-maxIA/*.swp
+
+# =========================
+# Misc temp / backup
+# =========================
+front-end-maxIA/*.bak
+front-end-maxIA/*.orig
+front-end-maxIA/*.tmp
